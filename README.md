@@ -1,0 +1,12 @@
+List of included files:
+- AERMAP.INP: Input file for the AERMP preprocessor
+- AERMINUTE_Cntrl.txt: Input file for the AERMINUTE preprocessor
+- aersurface.inp: Input file for the AERSURFACE preprocessor
+- aermet.inp: Input file for the AERMET preprocessor
+- MOVES_Base.mrs: MOVES5 runspec for the Base scenario
+- aermod.inp: Input file for the AERMOD dispersion model
+- Concentrations_Base.R: Post-processing script of AERMOD outputs for the Base scenario (existing traffic volumes)
+- Concentrations_2040.R: Post-processing script of AERMOD outputs for the 2040 scenario (projected traffic volumes for 2040)
+- Concentrations_MS.R: Post-processing script of AERMOD outputs for the Mode Shift scenario (hypotehetical 15% reduction in passenger vehicle volumes)
+- HealthAssessment.R: Script to calculate health impacts for each of the three scenarios
+- Wind.R: Script to produce windrose plots
